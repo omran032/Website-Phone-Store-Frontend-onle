@@ -29,17 +29,6 @@ export function renderHome() {
   // تشغيل الحركة التلقائية كل 3 ثواني
   startAutoHighlight(".categories-grid", ".category-card", 3000);
   startAutoHighlight(".features-grid", ".feature-card", 3000);
-
-  // تفعيل التمرير الناعم لأزرار CTA
-  const cta = document.getElementById("hero-cta");
-  if (cta) {
-    cta.addEventListener("click", (e) => {
-      e.preventDefault();
-      document
-        .getElementById("categories-section")
-        ?.scrollIntoView({ behavior: "smooth" });
-    });
-  }
 }
 
 /* ---------- Hero ---------- */
@@ -50,7 +39,7 @@ function heroHTML() {
             <span class="hero-badge">${storeInfo.tagline}</span>
             <h1 class="hero-title">${storeInfo.heroTitle}</h1>
             <p class="hero-subtitle">${storeInfo.heroSubtitle}</p>
-            <a href="#/category/phones" id="hero-cta" class="btn-sky hero-cta">
+            <a href="#/category/phones" class="btn-sky hero-cta">
                 <i class="bi bi-grid-3x3-gap me-2"></i>
                 ${storeInfo.heroCtaText}
             </a>
