@@ -48,23 +48,7 @@ export function renderFooter() {
 
           
 
-                <!-- العمود الثالث: معلومات الاتصال -->
-                <div class="col-lg-3 col-md-6 col-6">
-                    <h6 class="footer-heading">معلومات الاتصال</h6>
-                    <div class="footer-contact-item">
-                        <i class="bi bi-telephone"></i>
-                        <span dir="ltr">${storeInfo.phone}</span>
-                    </div>
- 
-                    <div class="footer-contact-item">
-                        <i class="bi bi-geo-alt"></i>
-                        <span>${storeInfo.address}</span>
-                    </div>
-                    <div class="footer-contact-item">
-                        <i class="bi bi-clock"></i>
-                        <span>${storeInfo.workHours}</span>
-                    </div>
-                </div>
+           
 
                 <!-- العمود الرابع: واتساب -->
                 <div class="col-lg-3 col-md-6">

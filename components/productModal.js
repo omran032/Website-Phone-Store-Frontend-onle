@@ -91,9 +91,13 @@ export function openProductModal(product) {
 
             <!-- التفاصيل -->
             <div class="modal-details">
-                <span class="modal-badge ${product.status === "new" ? "badge-new" : "badge-used"}">
-                    ${product.status === "new" ? "جديد" : "مستعمل"}
-                </span>
+                <div class="d-flex gap-2 mb-2">
+                    <span class="modal-badge ${product.status === "new" ? "badge-new" : "badge-used"}">
+                        ${product.status === "new" ? "جديد" : "مستعمل"}
+                    </span>
+                    ${product.offerPriceUsd ? `<span class="modal-badge" style="background: #d9534f;">عرض</span>` : ""}
+                </div>
+                
                 <h2 class="modal-title">${product.name}</h2>
                 <p class="modal-brand">${product.brand}</p>
 
